@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile/manga-hero.png" alt="Animated monochrome Japanese-inspired manga hero with Arman Singh's portfolio introduction" width="100%">
+<img src="assets/profile/Misty Mount Fuji Torii Landscape.png" alt="Misty Mount Fuji" width="100%">
 
 <br>
 
