@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="assets/profile/manga-hero.png" alt="Black-and-white manga illustration of a developer working at night" width="100%">
@@ -8,8 +7,6 @@
 **DEVELOPER · CREATIVE BUILDER · LIFELONG LEARNER**
 
 *Turning ideas into useful things, one project at a time.*
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1200&color=AAAAAA&center=true&vCenter=true&width=550&lines=Building+with+curiosity.;Learning+through+experimentation.;Creating+something+meaningful." alt="Animated introduction">
 
 [GitHub](https://github.com/armann9941) · [Repositories](https://github.com/armann9941?tab=repositories)
 
@@ -69,27 +66,7 @@ class Arman:
   </tr>
 </table>
 
----
-
-## 03 / REPOSITORY CONSTELLATION
-
-<p align="center">
-  <sub>A VISUAL MAP OF MY PROJECTS, LANGUAGES AND TECHNOLOGIES.</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/armann9941/github-constellation">
-    <img src="https://raw.githubusercontent.com/armann9941/github-constellation/main/assets/constellation.svg" width="100%" alt="GitHub Repository Constellation">
-  </a>
-</p>
-
-<p align="center">
-  <sub>EVERY PROJECT IS A STAR. EVERY CONNECTION TELLS A STORY.</sub>
-</p>
-
----
-
-## 04 / TOOLKIT
+## 03 / TOOLKIT
 
 <p>
   <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -100,7 +77,7 @@ class Arman:
   <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-## 05 / CURRENT CHAPTER
+## 04 / CURRENT CHAPTER
 
 - Building and refining practical web projects.
 - Exploring browser extension development.
@@ -111,8 +88,7 @@ class Arman:
 
 <div align="center">
 
-**静かに作り続ける。**
-
+**静かに作り続ける。**  
 *Keep building, quietly and consistently.*
 
 <sub>END OF PAGE · THE STORY CONTINUES</sub>
