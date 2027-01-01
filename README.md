@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="assets/profile/manga-hero.png" alt="Black-and-white manga illustration of a developer working at night" width="100%">
+<img src="assets/profile/manga-hero.png" alt="Animated monochrome Japanese-inspired manga hero with Arman Singh's portfolio introduction" width="100%">
+
+<br>
+
+<sub>PERSONAL PORTFOLIO &nbsp; / &nbsp; 2027 &nbsp; / &nbsp; INDIA</sub>
+
+<br><br>
 
 # ARMAN SINGH
 
@@ -8,15 +14,28 @@
 
 *Turning ideas into useful things, one project at a time.*
 
-[GitHub](https://github.com/armann9941) · [Repositories](https://github.com/armann9941?tab=repositories)
+<br>
+
+[GitHub](https://github.com/armann9941) &nbsp; · &nbsp;
+[Repositories](https://github.com/armann9941?tab=repositories)
+
+<br>
+
+<sub>静かに、創る。</sub>
+
+*Quietly, with purpose.*
 
 </div>
 
 ---
 
-## 01 / PROFILE
+<sub>01 &nbsp; / &nbsp; THE DEVELOPER</sub>
 
-I'm a developer who enjoys exploring ideas, building practical tools, and learning by making things. I'm especially interested in web experiences, browser extensions, creative software, and problem solving.
+## A little about me.
+
+I'm a developer who enjoys exploring ideas, building practical tools, and learning by making things.
+
+Interested in the intersection of technology, creativity, and thoughtful design — from browser extensions and web experiences to games and experimental projects.
 
 ```python
 class Arman:
@@ -31,53 +50,97 @@ class Arman:
     philosophy = "Build with curiosity. Improve with every iteration."
 ```
 
-## 02 / SELECTED WORK
+---
+
+<sub>02 &nbsp; / &nbsp; SELECTED WORKS</sub>
+
+## Things I've built.
+
+A collection of ideas, experiments, and projects brought to life.
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/armann9941/SnapMark">SNAPMARK ↗</a></strong><br>
-      A browser extension project for capturing, annotating, and organizing screenshots.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/armann9941/VaultLog">VAULTLOG ↗</a></strong><br>
-      A private, offline-first personal archive for organizing and preserving important information.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/armann9941/Last-30-Days">LAST 30 DAYS ↗</a></strong><br>
-      A top-down pixel-art survival game with resource gathering, enemies, and increasingly challenging days.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/armann9941/atelier-art-gallery">ATELIER ART GALLERY ↗</a></strong><br>
-      An open-access digital art gallery featuring artworks from museums around the world.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/armann9941/reading-remaining-work">READING REMAINING WORK ↗</a></strong><br>
-      A lightweight browser extension that tracks reading progress.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/armann9941/open-world-survival">OPEN WORLD SURVIVAL ↗</a></strong><br>
-      A 2D pixel-art open-world survival game built with Python and Pygame.
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+**01 — SNAPMARK**
+
+[Explore project ↗](https://github.com/armann9941/SnapMark)
+
+A browser extension for capturing, annotating, and organizing screenshots.
+
+</td>
+<td width="50%" valign="top">
+
+**02 — VAULTLOG**
+
+[Explore project ↗](https://github.com/armann9941/VaultLog)
+
+A private, offline-first personal archive for preserving important information.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 — LAST 30 DAYS**
+
+[Explore project ↗](https://github.com/armann9941/Last-30-Days)
+
+A top-down pixel-art survival game with resource gathering, enemies, and increasingly challenging days.
+
+</td>
+<td width="50%" valign="top">
+
+**04 — ATELIER ART GALLERY**
+
+[Explore project ↗](https://github.com/armann9941/atelier-art-gallery)
+
+An open-access digital art gallery featuring artworks from museums around the world.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**05 — READING REMAINING WORK**
+
+[Explore project ↗](https://github.com/armann9941/reading-remaining-work)
+
+A lightweight browser extension that tracks reading progress.
+
+</td>
+<td width="50%" valign="top">
+
+**06 — OPEN WORLD SURVIVAL**
+
+[Explore project ↗](https://github.com/armann9941/open-world-survival)
+
+A 2D pixel-art open-world survival game built with Python and Pygame.
+
+</td>
+</tr>
 </table>
 
-## 03 / TOOLKIT
+---
+
+<sub>03 &nbsp; / &nbsp; THE TOOLKIT</sub>
+
+## Tools of creation.
 
 <p>
-  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-## 04 / CURRENT CHAPTER
+---
+
+<sub>04 &nbsp; / &nbsp; CURRENT CHAPTER</sub>
+
+## Always in progress.
 
 - Building and refining practical web projects.
 - Exploring browser extension development.
@@ -88,9 +151,18 @@ class Arman:
 
 <div align="center">
 
-**静かに作り続ける。**  
+<sub>最後まで、作り続ける。</sub>
+
+## 静かに作り続ける。
+
 *Keep building, quietly and consistently.*
 
-<sub>END OF PAGE · THE STORY CONTINUES</sub>
+<br>
+
+<sub>THANK YOU FOR VISITING</sub>
+
+<br>
+
+<sub>END OF PAGE &nbsp; · &nbsp; THE STORY CONTINUES</sub>
 
 </div>
